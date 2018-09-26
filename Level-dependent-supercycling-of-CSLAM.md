@@ -1,1 +1,1 @@
-![](       opt-se-cslam/scripts/figures/GAMMA.png     )
+![](https://github.com/PeterHjortLauritzen/opt-se-cslam/blob/master/scripts/figures/GAMMA.png)
