@@ -1,4 +1,4 @@
-#Time-stepping changes
+# Time-stepping changes
 
 Changing nsplit=10 and rsplit=3 to nsplit 4 and rsplit=6: changes the CSLAM time-step from 180s to 225s and remapping time-step from 180s to 450s (FV uses 450s).
 
