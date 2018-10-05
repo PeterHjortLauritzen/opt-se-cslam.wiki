@@ -26,5 +26,7 @@ Speeds-up dycore by almost 9%
 
 In jet (level 33>k>0) run fvm_supercycling=3 and elsewhere increase Courant number fvm_supercycling=6
 
-Speeds dycore up by 21%; cslam is spedup by 
+Speeds dycore up by 21% compared to CONFIG1.
+
+ 
 
