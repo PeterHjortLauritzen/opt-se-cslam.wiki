@@ -9,7 +9,7 @@ Please note that this configuration is not stable unless nu_top is increased fro
 
 # Code optimization
 
-Baseline is based on CISL optmizations and use namelist:
+Baseline (CONFIG0) is based on CISL optmizations and use namelist:
 
 * nsplit=4
 * rsplit=6
@@ -18,5 +18,13 @@ Baseline is based on CISL optmizations and use namelist:
 * fvm_supercycling = 3
 * largeCourant_incr = .false.
 
-### Remove time dimension in fvm variables speeds-up dycore by almost 9%
+### CONFIG1: Remove time dimension in fvm variables 
+
+Speeds-up dycore by almost 9%
+
+### CONFIG2: level dependent fvm_supercycling
+
+In jet (level 33>k>0) run fvm_supercycling=3 and elsewhere increase Courant number fvm_supercycling=6
+
+Speeds dycore up by 21%; cslam is spedup by 
 
