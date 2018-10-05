@@ -9,7 +9,8 @@ Please note that this configuration is not stable unless nu_top is increased fro
 
 # Code optimization
 
-Baseline configuration uses:
+Baseline is based on CISL optmizations and use namelist:
+
 * nsplit=4
 * rsplit=6
 * qsplit=1
@@ -17,4 +18,5 @@ Baseline configuration uses:
 * fvm_supercycling = 3
 * largeCourant_incr = .false.
 
+Removing 2 time-
 
