@@ -18,6 +18,8 @@ Baseline (CONFIG0) is based on CISL optmizations and use namelist:
 * fvm_supercycling = 3
 * largeCourant_incr = .false.
 
+Using NTHRDS=1 and 450 cores (pecount 450). At his core-count FV dyn_run is 10s. CONFIG3 is still over 4 times slower (46s). These tests should be repeated at higher core counts!
+
 ### CONFIG1: Remove time dimension in fvm variables 
 
 Speeds-up dycore by almost 9%
@@ -33,3 +35,10 @@ Speeds dycore up by 21% compared to CONFIG1.
 This configuration needs to be tested for accuracy since the large Courant number increment is 1st order; so any tracer mass getting advected beyond Courant number one is only 1st order accuracte.
 
 Dynamical core total is 50% faster than CONFIG1 adn 24% faster than CONFIG2 
+
+TODO
+====
+
+check why low order is crashing in sponge
+check with test tracers (mass-conservation etc.)
+
