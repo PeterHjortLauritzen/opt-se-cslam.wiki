@@ -36,13 +36,12 @@ This configuration needs to be tested for accuracy since the large Courant numbe
 
 Dynamical core total is 50% faster than CONFIG1 adn 24% faster than CONFIG2 
 
-TODO
-====
+# TODO
 
 check why low order is crashing in sponge
 check with test tracers (mass-conservation etc.)
 
-
+# user_nl_cam
 
 user_nl_cam used for performance studies:
 
