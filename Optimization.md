@@ -18,7 +18,7 @@ Baseline (CONFIG0) is based on CISL optmizations and use namelist:
 * fvm_supercycling = 3
 * largeCourant_incr = .false.
 
-Using NTHRDS=1 and 450 cores (pecount 450). At his core-count FV dyn_run is 10s. CONFIG3 is still over 4 times slower (46s). These tests should be repeated at higher core counts!
+Using NTHRDS=1 and 450 cores (pecount 450). At this core-count FV dyn_run is 10s. CONFIG3 is still over 4 times slower (46s). These tests should be repeated at higher core counts!
 
 ### CONFIG1: Remove time dimension in fvm variables 
 
