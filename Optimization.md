@@ -18,5 +18,5 @@ Baseline is based on CISL optmizations and use namelist:
 * fvm_supercycling = 3
 * largeCourant_incr = .false.
 
-Removing 2 time-
+### Remove time dimension in fvm variables speeds-up dycore by almost 9%
 
