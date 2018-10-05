@@ -30,6 +30,6 @@ Speeds dycore up by 21% compared to CONFIG1.
 
 ### CONFIG3: fvm_supercycling=fvm_supercycling_jet=6 and use large Courant number increment in all layers
 
-This configuration needs to be tested for accuracy since the large Courant number increment is 1st order; so any tracer mass getting advected beyond Courant number one is only 1st order accuracte mixed with third-order for mass in Courant number 0 to 1.
+This configuration needs to be tested for accuracy since the large Courant number increment is 1st order; so any tracer mass getting advected beyond Courant number one is only 1st order accuracte.
 
 Dynamical core total is 50% faster than CONFIG1 adn 24% faster than CONFIG2 
