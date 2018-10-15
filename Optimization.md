@@ -38,7 +38,6 @@ Dynamical core total is 50% faster than CONFIG1 adn 24% faster than CONFIG2
 
 # TODO
 
-check why low order is crashing in sponge
 check with test tracers (mass-conservation etc.)
 
 # user_nl_cam
