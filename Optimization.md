@@ -1,24 +1,12 @@
 # Time-stepping changes
 
-Changing nsplit=10 and rsplit=3 to nsplit 4 and rsplit=6: changes the CSLAM time-step from 180s to 225s and remapping time-step from 180s to 450s (FV uses 450s).
+Changing nsplit=10 and rsplit=3 to nsplit 5 and rsplit=6 (using large Courant number increment) changes dyn_run from 
+ 122.430s to 78.498s (a 0.6x speed-up). 
 
-* Remapping goes from 16s to 13s.
-* prim_advec_tracers_fvm goes from 730s to 590s which is a 24% speed-up (which pretty much matches the 25% increase in CSLAM time-step!). 
-
-Please note that this configuration is not stable unless nu_top is increased from 2.5e5 to 1e6.
+(please note that this configuration is not stable unless nu_top is increased from 2.5e5 to 1e6).
 
 # Code optimization
 
-Baseline (CONFIG0) is based on CISL optmizations and use namelist:
-
-* nsplit=4
-* rsplit=6
-* qsplit=1
-* fvm_supercycling = 3
-* fvm_supercycling = 3
-* largeCourant_incr = .false.
-
-Using NTHRDS=1 and 450 cores (pecount 450). At this core-count FV dyn_run is 10s. CONFIG3 is still over 4 times slower (46s). These tests should be repeated at higher core counts!
 
 ### CONFIG1: Remove time dimension in fvm variables 
 
